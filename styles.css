@@ -800,7 +800,12 @@ body.gold-menu-open {overflow:hidden;}
 .gold-plus:before {content:'+';}.gold-item[open] .gold-plus:before {content:'−';}
 .gold-sub {padding:0 0 12px 38px;display:grid;gap:3px;}
 .gold-sub a {color:#e0d6c5;text-decoration:none;padding:8px 0;font:15px Arial,sans-serif;}
-.gold-menu a:hover,.gold-menu summary:hover {color:#fff;}
+.gold-menu a:hover {color:#fff;}
+.gold-menu .gold-item summary,
+.gold-menu .gold-item summary:hover,
+.gold-menu .gold-item summary:focus,
+.gold-menu .gold-item summary:active,
+.gold-menu .gold-item[open] summary {color:#f1d39b;}
 .gold-menu :focus-visible,.gold-menu-trigger:focus-visible {outline:2px solid #f2ce84;outline-offset:3px;}
 .gold-menu-foot {margin-top:auto;padding-top:32px;}
 .gold-menu-foot div {display:flex;gap:24px;border-top:1px solid #80663d;margin-top:12px;padding-top:16px;}
