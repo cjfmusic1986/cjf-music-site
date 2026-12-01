@@ -12,9 +12,7 @@
 .cjf-news-link{display:block;width:100%;overflow:hidden;color:#e8c78a;text-decoration:none;font-size:14px;font-weight:700;padding:9px 0}
 .cjf-news-text{display:block;width:max-content;white-space:nowrap;padding-left:100%;animation:cjf-news-scroll 22s linear infinite}
 @keyframes cjf-news-scroll{to{transform:translateX(-100%)}}
-.cjf-news:hover .cjf-news-text,.cjf-news:focus-within .cjf-news-text,.cjf-news.is-paused .cjf-news-text{animation-play-state:paused}
-.cjf-news-pause{flex:none;background:#111;color:#e8c78a;border:0;border-left:1px solid #59492f;padding:0 12px;cursor:pointer;font-size:14px}
-@media(prefers-reduced-motion:reduce){.cjf-news-text{animation:none;padding:0 12px;width:auto;white-space:normal}.cjf-news-pause{display:none}}
+@media(prefers-reduced-motion:reduce){.cjf-news-text{animation:none;padding:0 12px;width:auto;white-space:normal}}
 </style>
 </head>
 <body>  
@@ -44,12 +42,7 @@
 <aside class="cjf-news" aria-label="Latest release">
   <span class="cjf-news-label">NEW RELEASE</span>
   <div class="cjf-news-window"><a class="cjf-news-link" href="remix-projects.html"><span class="cjf-news-text">Styles P &amp; Havoc – Wreckage Manner (CJF Remix) &nbsp; • &nbsp; OUT NOW ↗</span></a></div>
-  <button class="cjf-news-pause" type="button" aria-label="Pause news scroll" aria-pressed="false">Ⅱ</button>
 </aside>
-<script>
-(()=>{const ticker=document.querySelector('.cjf-news');const button=ticker.querySelector('button');button.addEventListener('click',()=>{const paused=ticker.classList.toggle('is-paused');button.textContent=paused?'▶':'Ⅱ';button.setAttribute('aria-pressed',String(paused));button.setAttribute('aria-label',paused?'Resume news scroll':'Pause news scroll');});})();
-</script>
-
 <header class="hero">
 
   <div class="hero-content">
