@@ -773,3 +773,37 @@ body { padding-bottom: 110px; }
 @media(max-width:700px){body{padding-bottom:155px}.cjf-featured-album{margin:20px 12px;padding:16px}.cjf-featured-head{flex-direction:column;text-align:center}.cjf-featured-head img{width:190px;height:190px}.cjf-player{flex-wrap:wrap;padding:9px 12px;gap:6px}.cjf-player-art{width:38px;height:38px}.cjf-player-meta{width:auto;flex:1}.cjf-player-center{flex-basis:100%;order:2}.cjf-player-volume{display:none}}
 /* Prevent mobile dropdowns from appearing unless expanded */
 @media(max-width:768px){.dropdown .dropdown-menu{display:none}.dropdown.open .dropdown-menu{display:block}}
+
+/* CJF Black Gold navigation — scoped to upgraded pages */
+.cjf-gold-nav {background:#101010;border-bottom:1px solid #6e552e;gap:18px;padding:12px clamp(16px,4vw,48px);}
+.gold-nav-tag,.gold-micro,.gold-search-label,.gold-number {font-family:ui-monospace,Consolas,monospace;letter-spacing:.14em;font-size:10px;color:#c8a66b;font-weight:600;}
+.gold-menu-trigger {display:flex;align-items:center;gap:12px;border:1px solid #a9874c;background:transparent;color:#e8c78a;padding:11px 18px;border-radius:3px;font:700 15px Arial,sans-serif;cursor:pointer;}
+.gold-menu-bars {width:23px;height:13px;border-top:2px solid currentColor;border-bottom:2px solid currentColor;position:relative;}
+.gold-menu-bars:after {content:'';position:absolute;top:4px;left:0;width:15px;border-top:2px solid currentColor;}
+body.gold-menu-open {overflow:hidden;}
+.gold-menu {position:fixed;inset:0 auto 0 0;margin:0;width:min(100%,440px);max-width:100%;height:100%;height:100dvh;max-height:none;border:0;border-right:1px solid #8b6b39;background:radial-gradient(ellipse at 0 0,#30251a 0,transparent 45%),#121212;color:#f5eee1;padding:0;overflow:auto;overscroll-behavior:contain;}
+.gold-menu[open] {animation:gold-slide .28s ease-out;}
+.gold-menu::backdrop {background:rgba(0,0,0,.72);}
+@keyframes gold-slide {from {transform:translateX(-100%);}to {transform:translateX(0);}}
+.gold-menu-inner {min-height:100%;display:flex;flex-direction:column;padding:26px clamp(20px,5vw,34px);}
+.gold-menu-head {display:flex;justify-content:space-between;align-items:flex-start;border-bottom:1px solid #80663d;padding-bottom:24px;margin-bottom:24px;}
+.gold-menu-head h2 {font-family:Arial,Helvetica,sans-serif;font-size:clamp(30px,8vw,42px);font-weight:900;letter-spacing:-.075em;line-height:1.15;margin-top:8px;color:#f5eee1;}
+.gold-menu-head h2 span {color:#d6ae65;}
+.gold-close {background:none;border:1px solid #655135;color:#e8c78a;width:42px;height:42px;font-size:28px;line-height:1;cursor:pointer;}
+.gold-search-label {display:block;margin-bottom:7px;}
+#gold-search {width:100%;background:#1c1b19;border:1px solid #685438;border-radius:3px;padding:12px;color:#fff;font:15px Arial,sans-serif;margin-bottom:18px;}
+.gold-item {border-bottom:1px solid #3c3428;}
+.gold-item[hidden],#gold-empty[hidden] {display:none;}
+.gold-main-link,.gold-item summary {display:grid;grid-template-columns:30px 1fr 22px;align-items:center;gap:8px;padding:17px 0;color:#f1d39b;text-decoration:none;font:800 clamp(18px,5vw,24px)/1.2 Arial,Helvetica,sans-serif;letter-spacing:-.045em;cursor:pointer;list-style:none;}
+.gold-item summary::-webkit-details-marker {display:none;}
+.gold-arrow,.gold-plus {font-size:19px;color:#b99555;text-align:right;font-weight:400;}
+.gold-plus:before {content:'+';}.gold-item[open] .gold-plus:before {content:'−';}
+.gold-sub {padding:0 0 12px 38px;display:grid;gap:3px;}
+.gold-sub a {color:#e0d6c5;text-decoration:none;padding:8px 0;font:15px Arial,sans-serif;}
+.gold-menu a:hover,.gold-menu summary:hover {color:#fff;}
+.gold-menu :focus-visible,.gold-menu-trigger:focus-visible {outline:2px solid #f2ce84;outline-offset:3px;}
+.gold-menu-foot {margin-top:auto;padding-top:32px;}
+.gold-menu-foot div {display:flex;gap:24px;border-top:1px solid #80663d;margin-top:12px;padding-top:16px;}
+.gold-menu-foot a {color:#e8c78a;text-decoration:none;font-size:13px;}
+@media(max-width:600px){.gold-nav-tag{display:none;}.cjf-gold-nav .logo img{height:45px;}}
+@media(prefers-reduced-motion:reduce){.gold-menu[open]{animation:none;}}
