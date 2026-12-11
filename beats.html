@@ -7,6 +7,27 @@
 <title>CJF Beats</title>
 <link href="styles.css" rel="stylesheet"/>
 <link href="beats-player.css" rel="stylesheet"/>
+<style>
+.cjf-beat-options{max-width:1000px;margin:48px auto;padding:0 20px;color:#e8c78a;box-sizing:border-box}
+.cjf-beat-options h2{text-align:center;color:#d6ae65;margin-bottom:24px}
+.cjf-options-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}
+.cjf-option{background:#141414;border:1px solid #b58b48;border-radius:12px;padding:24px;text-align:left;box-sizing:border-box}
+.cjf-option h3{color:#d6ae65;margin:0 0 8px;font-size:1.25rem}
+.cjf-option-price{font-size:2rem;font-weight:bold;color:#e8c78a;margin:0 0 18px}
+.cjf-option ul{list-style:none;padding:0;margin:0;color:#eee}
+.cjf-option li{padding:10px 0;border-bottom:1px solid #333;line-height:1.5;display:flex;gap:10px}
+.cjf-option li::before{content:'♫';color:#d6ae65;flex-shrink:0}
+.cjf-option li:last-child{border:0;color:#e8c78a;font-weight:bold}
+@media(max-width:650px){.cjf-options-grid{grid-template-columns:1fr}.cjf-option{padding:20px}}
+
+.cjf-option-price small{font-size:.85rem;font-weight:normal}
+.cjf-option-intro{color:#ddd;margin:0 0 16px;font-size:.95rem}
+.cjf-license-notes{margin-top:24px;padding:20px;border:1px solid #b58b48;border-radius:12px;background:#141414;color:#eee;text-align:left;overflow-wrap:anywhere}
+.cjf-license-notes h3,.cjf-license-notes a{color:#e8c78a}
+.cjf-license-notes ul{padding-left:20px;line-height:1.6}
+.cjf-license-notes li{margin-bottom:8px}
+.cjf-email-license{display:block;margin-top:18px;padding:12px;background:#d6ae65;color:#111!important;text-align:center;border-radius:6px;font-weight:700;text-decoration:none}.cjf-email-license:hover{background:#e8c78a}
+</style>
 </meta></head>
 <body>
 <nav class="navbar cjf-gold-nav" aria-label="Main navigation">
@@ -21,7 +42,7 @@
     <input id="gold-search" type="search" placeholder="Search projects or pages" autocomplete="off">
     <div class="gold-links">
 <div class="gold-item"><a class="gold-main-link" href="index.html"><span class="gold-number">01</span><span>Home</span><span class="gold-arrow" aria-hidden="true">↗</span></a></div>
-<div class="gold-item"><a class="gold-main-link" href="beats.html"><span class="gold-number">02</span><span>Beats</span><span class="gold-arrow" aria-hidden="true">↗</span></a></div>
+<details class="gold-item"><summary><span class="gold-number">02</span><span>Beats</span><span class="gold-plus" aria-hidden="true"></span></summary><div class="gold-sub"><a href="beats.html">Free Beats &amp; Licensing</a><a href="beat-catalog.html">Full Beat Catalog</a><a href="beats-1.html">Beats 1</a></div></details>
 <details class="gold-item"><summary><span class="gold-number">03</span><span>Jay-Z Remixes</span><span class="gold-plus" aria-hidden="true"></span></summary><div class="gold-sub"><a href="jayz-remixes.html">All Jay-Z Projects</a><a href="theblendprint.html">The Blendprint</a><a href="theblackblend.html">The Black Blend</a><a href="american-blend.html">The American Blend</a><a href="soul-of-hov.html">The Soul Of Hov</a></div></details>
 <details class="gold-item"><summary><span class="gold-number">04</span><span>Original Projects</span><span class="gold-plus" aria-hidden="true"></span></summary><div class="gold-sub"><a href="original-projects.html">All Original Projects</a><a href="ash3.html">I'm Here Now</a><a href="kquing-liv.html">Baddie From Around The Way</a><a href="cjf-radiovol3.html">CJF Radio Vol 3</a><a href="2024-musical-odyssey.html">2024: A Musical Odyssey</a></div></details>
 <div class="gold-item"><a class="gold-main-link" href="remix-projects.html"><span class="gold-number">05</span><span>Remix Projects</span><span class="gold-arrow" aria-hidden="true">↗</span></a></div>
@@ -37,8 +58,8 @@
 <p class="description">
       Download free boom bap instrumentals produced by CJF1986.
       If you record a song using one of these beats, I'd love to hear it.
-      For exclusive licenses, custom production, or collaborations,
-      get in touch through email
+      For beat licenses, custom production, or collaborations,
+      <a href="mailto:cjfproductions1986@gmail.com">get in touch by email</a>.
     </p>
 </section>
 <div class="album-grid">
@@ -74,19 +95,86 @@
 
 <!-- Add the rest of your beats here -->
 </div>
-<section class="description">
-<h2>Need Exclusive Production?</h2>
-<p>
-      Looking for a custom beat, exclusive license, or a full production
-      for your next project? I'm always open to collaborating with artists
-      who appreciate classic East Coast hip-hop.
-    </p>
-<div class="hero-buttons">
-<a href="https://linktr.ee/cjfernanders1986" target="_blank">
-<button>Beat Catalog</button>
-</a>
+<section class="cjf-beat-options" aria-labelledby="beat-options-title">
+<h2 id="beat-options-title">Beat Pricing &amp; Licensing</h2>
+<p style="text-align:center;color:#eee;margin-bottom:24px">All paid licenses are arranged directly by email, with payment through PayPal and private file delivery.</p>
+<div class="cjf-options-grid">
+<article class="cjf-option">
+<h3>Free Download</h3>
+<p class="cjf-option-price">$0 <small>per beat</small></p>
+<p class="cjf-option-intro">For demos and practice</p>
+<ul>
+<li>MP3 (128kbps)</li>
+<li>Tagged beat</li>
+<li>No customization</li>
+<li>Non-monetized YouTube use only</li>
+<li>Producer credit required</li>
+<li>Non-exclusive rights</li>
+</ul>
+</article>
+<article class="cjf-option">
+<h3>Basic Lease</h3>
+<p class="cjf-option-price">$20 <small>per beat</small></p>
+<p class="cjf-option-intro">For independent artists</p>
+<ul>
+<li>High-quality MP3</li>
+<li>Untagged beat</li>
+<li>Commercial streaming rights</li>
+<li>Up to 50,000 streams</li>
+<li>Producer credit required</li>
+<li>Non-exclusive rights</li>
+</ul>
+<a class="cjf-email-license" href="mailto:cjfproductions1986@gmail.com?subject=Beat%20License%20Request%20-%20Basic%20Lease&amp;body=Beat%20title%3A%20%0D%0ARequested%20license%3A%20Basic%20Lease%0D%0AArtist%20name%3A%20%0D%0A">Request Basic Lease</a>
+</article>
+<article class="cjf-option">
+<h3>Premium Lease</h3>
+<p class="cjf-option-price">$50 <small>per beat</small></p>
+<p class="cjf-option-intro">For professional releases</p>
+<ul>
+<li>MP3 + WAV (24-bit, 44.1kHz)</li>
+<li>Untagged beat</li>
+<li>Commercial streaming rights</li>
+<li>Up to 250,000 streams</li>
+<li>Producer credit required</li>
+<li>Non-exclusive rights</li>
+</ul>
+<a class="cjf-email-license" href="mailto:cjfproductions1986@gmail.com?subject=Beat%20License%20Request%20-%20Premium%20Lease&amp;body=Beat%20title%3A%20%0D%0ARequested%20license%3A%20Premium%20Lease%0D%0AArtist%20name%3A%20%0D%0A">Request Premium Lease</a>
+</article>
+<article class="cjf-option">
+<h3>Exclusive License</h3>
+<p class="cjf-option-price">$130 <small>per beat</small></p>
+<p class="cjf-option-intro">For serious recording artists</p>
+<ul>
+<li>MP3, WAV (24-bit, 44.1kHz) + stems (trackouts)</li>
+<li>Untagged beat</li>
+<li>Minor customization</li>
+<li>Unlimited streams</li>
+<li>50/50 songwriting split</li>
+<li>Exclusive rights, subject to prior leases</li>
+</ul>
+<a class="cjf-email-license" href="mailto:cjfproductions1986@gmail.com?subject=Beat%20License%20Request%20-%20Exclusive%20License&amp;body=Beat%20title%3A%20%0D%0ARequested%20license%3A%20Exclusive%20License%0D%0AArtist%20name%3A%20%0D%0A">Request Exclusive License</a>
+</article>
+</div>
+<div class="cjf-license-notes">
+<h3>Licensing Conditions</h3>
+<ul>
+<li>Where required, credit: Produced by CJF1986 (CJF Music).</li>
+<li>No unauthorized resale or redistribution of instrumentals.</li>
+<li>No unauthorized YouTube Content ID registration.</li>
+<li>Previously purchased non-exclusive licenses remain valid after an exclusive sale.</li>
+<li>Songwriting, publishing and master recording ownership are defined separately in the license agreement. A 50/50 songwriting split does not imply a 50/50 split of all revenue.</li>
+</ul>
+<p>Contact <a href="mailto:cjfproductions1986@gmail.com">CJF Music</a> for paid licenses, delivery details and the full license agreement.</p>
+</div>
+<div class="cjf-license-notes cjf-payment-info" style="text-align:center" aria-labelledby="payment-title">
+<h3 id="payment-title">Payments &amp; Delivery</h3>
+<p>All beat licenses are arranged directly through CJF Music. Payments are accepted through PayPal, and audio files and licensing agreements are delivered privately after payment is confirmed.</p>
+<p style="color:#e8c78a;font-weight:600">Please confirm beat availability and licensing terms by email before submitting payment.</p>
+<a href="https://www.paypal.com/paypalme/CJFMusicGroup" target="_blank" rel="noopener noreferrer" style="display:inline-block;background:#d6ae65;color:#111;font-weight:700;text-decoration:none;border-radius:6px;padding:12px 22px">Pay with PayPal ↗</a>
 </div>
 </section>
+
+<section class="description"><h2>Full Beat Catalog</h2><div class="hero-buttons"><a href="beat-catalog.html"><button type="button">Explore Full Beat Catalog</button></a></div></section>
 </main>
 <footer>
 <p>© 2027 CJF Music. All rights reserved.</p>
